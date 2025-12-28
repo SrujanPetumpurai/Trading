@@ -1,0 +1,1 @@
+export type subscriptionMethod = "SUBSCRIBE" | "UNSUBSCRIBE";
